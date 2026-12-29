@@ -377,7 +377,7 @@ export function Listing({ items, page }) {
 }
 function Share({ post, compact }) {
   let link = encodeURIComponent(
-      (process.env.NEXT_PUBLIC_SITE_URL || "https://www.chnanj.vercel.app") +
+      (process.env.NEXT_PUBLIC_SITE_URL || "https://chnanj.vercel.app") +
         (post.url || post.id),
     ),
     title = encodeURIComponent(post.name || post.title);
