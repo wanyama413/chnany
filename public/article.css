@@ -1,0 +1,70 @@
+.blog-single.dlab-blog.sidebar .dlab-media,
+.blog-single.dlab-blog.sidebar .dlab-media img,
+.dlab-blog.blog-single .dlab-media,
+.dlab-blog.blog-single .dlab-media img {
+  max-height: inherit !important;
+}
+.blog-single.dlab-blog.sidebar ul {
+  margin-bottom: 30px;
+}
+.dlab-blog .dlab-meta > ul {
+  margin-left: 0;
+  margin-right: 0;
+  padding-left: 0 !important;
+  margin-bottom: 15px !important;
+}
+.dlab-blog .dlab-meta > ul > li {
+  padding-right: 0;
+  margin-bottom: 0 !important;
+}
+@media (min-width: 992px) {
+  .blog-single.dlab-blog.sidebar h1 {
+    font-size: 2.25rem;
+    display: block !important;
+  }
+  .blog-single.dlab-blog.sidebar .h2,
+  .blog-single.dlab-blog.sidebar h2 {
+    font-size: 2.1rem;
+  }
+  .blog-single.dlab-blog.sidebar .h3,
+  .blog-single.dlab-blog.sidebar h3 {
+    font-size: 1.875rem;
+  }
+  .blog-single.dlab-blog.sidebar .h4,
+  .blog-single.dlab-blog.sidebar h4 {
+    font-size: 1.25rem;
+  }
+}
+.extra-blog .dlab-blog.style-1 .dlab-info .meta-bottom {
+  display: none;
+}
+/* Invisible reCAPTCHA v3 has no visible widget, so collapse the empty
+   captcha wrapper instead of reserving ~38px of blank space above Submit. */
+#commentform .contact-area {
+  margin-bottom: 0;
+}
+#commentform .contact-area .donation-form-captcha {
+  margin-top: 0;
+}
+
+/* Only the September bulletin uses the compact newsletter paragraph rhythm. */
+.newsletter :is(.MsoNormal, [class^="MsoListParagraph"]) {
+  margin: 0 0 8pt;
+  font:
+    12pt/115% Aptos,
+    sans-serif;
+}
+.newsletter [class^="MsoListParagraph"] {
+  margin-left: 0.5in;
+}
+.newsletter :is(.MsoListParagraphCxSpFirst, .MsoListParagraphCxSpMiddle) {
+  margin-bottom: 0;
+}
+.blog-content-body {
+  display: flow-root;
+}
+/* Imported newsletter dividers with no visible rule still separate paragraphs. */
+.blog-content-body .MsoNormal hr {
+  height: 0;
+  border: 0;
+}

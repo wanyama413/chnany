@@ -1,0 +1,103 @@
+
+    .content-inner.single-post {
+        padding-top: 80px;
+        padding-bottom: 70px;
+    }
+    .single-post .blog-single .dz-media,
+    .single-post .blog-single .dz-media img {
+        max-height: 550px;
+        object-fit: cover;
+        overflow: hidden;
+        object-fit: cover;
+        border-radius: 0.75rem;
+    }
+    .single-post .blog-single ul li {
+        list-style: disc;
+    }
+    .single-post .blog-single ol li {
+        list-style: inherit;
+    }
+    .single-post .blog-single ul li,
+    .single-post .blog-single ol li {
+        margin-bottom: 5px;
+    }
+    .single-post .blog-single ul li:last-of-type,
+    .single-post .blog-single ol li:last-of-type {
+        margin-bottom: 0;
+    }
+    .author-box .author-profile-info .author-profile-content ul li a {
+        display: flex !important;
+        align-items: center !important;
+        justify-content: center !important;
+    }
+    #st-1 {
+        z-index: 2 !important;
+    }
+        
+    /* Team Page */
+    body.page_cpt_teams .post-tags, body.page_cpt_teams #comment-list {
+        display: none !important;
+    }
+    [class*=page_member_] .single-details-page,
+        
+    .teams-details-page .single-details-page {
+        width: 100%;
+        max-width: 100%;
+    }
+    [class*=page_member_] .single-details-page .dz-card.style-1.blog-single,
+        
+    .teams-details-page .single-details-page .dz-card.style-1.blog-single {
+        display: flex;
+        align-items: flex-start;
+    }
+    
+    [class*=page_member_] .single-details-page .dz-card.style-1.blog-single .dz-media,
+    [class*=page_member_] .single-details-page .dz-card.style-1.blog-single .blog-single-content,
+    
+    .teams-details-page .single-details-page .dz-card.style-1.blog-single .dz-media,
+    .teams-details-page .single-details-page .dz-card.style-1.blog-single .blog-single-content {
+        width: 100%;
+        max-width: 100%;
+    }
+    @media (max-width: 767px) {
+        [class*=page_member_] .single-details-page .dz-card.style-1.blog-single,
+        
+        .teams-details-page .single-details-page .dz-card.style-1.blog-single {
+            display: block;
+        }
+        [class*=page_member_] .single-details-page .dz-card.style-1.blog-single .dz-media,
+        
+        .teams-details-page .single-details-page .dz-card.style-1.blog-single .dz-media {
+            width: auto;
+            max-width: inherit;
+            display: inline-block;
+        }
+        [class*=page_member_] .single-details-page .dz-card.style-1.blog-single .blog-single-content,
+        
+        .teams-details-page .single-details-page .dz-card.style-1.blog-single .blog-single-content {
+            padding-top: 35px;
+        }
+    }
+    @media (min-width: 768px) {
+        [class*=page_member_] .single-details-page .dz-card.style-1.blog-single .dz-media,
+        
+        .teams-details-page .single-details-page .dz-card.style-1.blog-single .dz-media {
+            width: 100%;
+            max-width: 25%;
+            position: sticky;
+            top: 120px;
+        }
+        [class*=page_member_] .single-details-page .dz-card.style-1.blog-single .blog-single-content,
+        
+        .teams-details-page .single-details-page .dz-card.style-1.blog-single .blog-single-content {
+            width: 100%;
+            max-width: calc(100% - 25%);
+        }
+        [class*=page_member_] .single-details-page .dz-card.style-1.blog-single .blog-single-content,
+        
+        .teams-details-page .single-details-page .dz-card.style-1.blog-single .blog-single-content {
+            padding-left: 40px;
+        }
+		.dz-media-image{display:flex!important;min-height:375px;place-items:center}
+    }
+    

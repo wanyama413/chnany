@@ -1,0 +1,86 @@
+{
+  "/": {
+    "title": "Cannabis & Hemp Networking Association New Jersey",
+    "description": "Cannabis & Hemp Networking Association New Jersey",
+    "body": "page_home",
+    "type": "home"
+  },
+  "/about-us": {
+    "title": "About Us",
+    "description": "",
+    "body": "page_about-us_",
+    "type": "about-us"
+  },
+  "/member-directory": {
+    "title": "Member Directory | CHNANJ",
+    "description": "Member Directory | CHNANJ",
+    "body": "page_member-directory_",
+    "type": "member-directory"
+  },
+  "/gallery": {
+    "title": "Gallery | CHNANJ",
+    "description": "Gallery | CHNANJ",
+    "body": "page_gallery_",
+    "type": "gallery"
+  },
+  "/blog": {
+    "title": "CHNANJ",
+    "description": "",
+    "body": "page_blog_",
+    "type": "blog"
+  },
+  "/resources": {
+    "title": "Resources",
+    "description": "",
+    "body": "page_resources_",
+    "type": "resources"
+  },
+  "/contact-us": {
+    "title": "Contact Us",
+    "description": "",
+    "body": "page_contact-us_",
+    "type": "contact-us"
+  },
+  "/become-a-member": {
+    "title": "Become A Member",
+    "description": "",
+    "body": "page_become-a-member_",
+    "type": "become-a-member"
+  },
+  "/blog?page=2": {
+    "title": "CHNANJ",
+    "description": "",
+    "body": "page_blog_",
+    "type": "blog"
+  },
+  "/member-guidlines": {
+    "title": "Member Guidlines",
+    "description": "",
+    "body": "page_member-guidlines_",
+    "type": "member-guidlines"
+  },
+  "/blog?page=1": {
+    "title": "CHNANJ",
+    "description": "",
+    "body": "page_blog_",
+    "type": "blog"
+  },
+  "/signin": {
+    "title": "CHNANJ",
+    "description": "",
+    "body": "page_signin_",
+    "type": "signin"
+  },
+  "/customer/forget-password": {
+    "title": "CHNANJ",
+    "description": "",
+    "body": "page_customer_forget-password",
+    "type": "customer-forget-password"
+  },
+  "/search": {
+    "title": "CHNANJ",
+    "description": "",
+    "body": "page_search_",
+    "type": "search"
+  }
+}

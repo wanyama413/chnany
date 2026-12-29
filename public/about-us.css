@@ -1,0 +1,115 @@
+
+    .page_home .about-wraper-1 .dz-media.left {
+        margin-top: 0;
+    }
+    .section-head.style-1 .sub-title:empty {
+        display: none;
+    }
+    @media (min-width: 992px) {
+        .page_home .about-wraper-1 .about-details {
+            border-left: 1px solid #ddd;
+        }   
+    }
+    @media (min-width: 1025px) {
+        .page_home .about-wraper-1 .about-details {
+            padding-left: 70px !important;
+        }
+        .page_home .about-wraper-1 .about-details-inner {
+            width: 100%;
+            max-width: 500px;
+        }
+        .page_home .about-wraper-1 .section-head.style-1 h2.title {
+            font-size: 42px;
+        }
+        .page_home .about-wraper-1 .dz-media.left {
+            padding-right: 40px;
+        }
+        .page_home .dz-media.left {
+            padding: 0;
+            max-width: 350px;
+            text-align: center;
+            margin-left: auto;
+            margin-right: auto;
+        }
+        .page_home .dz-media.left img {
+            border-radius: 1rem;
+            max-width: 100%;
+            height: auto;
+            position: relative;
+            z-index: 2;
+        }
+        .page_home .about-wraper-1 .dz-media.left::after {
+            top: -20px;
+            left: 0;
+            right: 0;
+            width: auto;
+            height: 105%;
+            border-radius: 20px;
+        }
+    }
+    @media (min-width: 1200px) {
+        .page_home .about-wraper-1 .about-details {
+            padding-left: 120px !important;
+        }
+        .page_home .about-wraper-1 .dz-media.left {
+            padding-right: 0;
+        }
+    }
+
+
+.page_home .about-wraper-1 .dz-media.left {
+	margin-top: 0;
+}
+.section-head.style-1 .sub-title:empty {
+	display: none;
+}
+@media (min-width: 992px) {
+	.page_home .about-wraper-1 .about-details {
+		border-left: 1px solid #ddd;
+	}   
+}
+@media (min-width: 1025px) {
+	.page_home .about-wraper-1 .about-details {
+		padding-left: 70px !important;
+	}
+	.page_home .about-wraper-1 .about-details-inner {
+		width: 100%;
+		max-width: 500px;
+	}
+	.page_home .about-wraper-1 .section-head.style-1 h2.title {
+		font-size: 42px;
+	}
+	.page_home .about-wraper-1 .dz-media.left {
+		padding-right: 40px;
+	}
+	.page_home .dz-media.left {
+		padding: 0;
+		max-width: 350px;
+		text-align: center;
+		margin-left: auto;
+		margin-right: auto;
+	}
+	.page_home .dz-media.left img {
+		border-radius: 1rem;
+		max-width: 100%;
+		height: auto;
+		position: relative;
+		z-index: 2;
+	}
+	.page_home .about-wraper-1 .dz-media.left::after {
+		top: -20px;
+		left: 0;
+		right: 0;
+		width: auto;
+		height: 105%;
+		border-radius: 20px;
+	}
+}
+@media (min-width: 1200px) {
+	.page_home .about-wraper-1 .about-details {
+		padding-left: 120px !important;
+	}
+	.page_home .about-wraper-1 .dz-media.left {
+		padding-right: 0;
+	}
+}

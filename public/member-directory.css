@@ -1,0 +1,96 @@
+
+.team-section {
+    padding-top: 80px !important;
+    padding-bottom: 50px !important;
+}
+.team-section .dz-team.style-1 .dz-media {
+    padding-bottom: 125%;
+}
+.team-section .dz-team.style-1 .dz-media > a {
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: absolute;
+}
+.team-section .dz-team.style-1 .dz-media > a > span {
+    width: 100%;
+    height: 100%;
+    color: #808080;
+    font-size: 80px;
+    font-weight: 800;
+    padding-bottom: 0;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #dfdfdf;
+    text-transform: uppercase;
+}
+.team-section .dz-team.style-1 .dz-media > a > img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+.dz-team.style-1 .team-social li, .dz-team.style-1 .team-social li > a {
+    width: 35px;
+    height: 35px;
+    flex-shrink: 0;
+    font-size: 0;
+    margin: 0 2px;
+    margin-bottom: 4px;
+}
+.dz-team.style-1 .team-social li > a {
+    font-size: 18px;
+}
+.dz-team.style-1 .team-social li:nth-child(1) {
+    transition: .1s;
+}
+.dz-team.style-1 .team-social li:nth-child(2) {
+    transition: .2s;
+}
+.dz-team.style-1 .team-social li:nth-child(3) {
+    transition: .3s;
+}
+.dz-team.style-1 .team-social li:nth-child(4) {
+    transition: .4s;
+}
+.dz-team.style-1 .team-social li:nth-child(5) {
+    transition: .5s;
+}
+.dz-team.style-1 .team-social li:nth-child(6) {
+    transition: .6s;
+}
+.dz-team.style-1 .team-social li:nth-child(7) {
+    transition: .7s;
+}
+.dz-team.style-1 .dz-media::after {
+    background-color: var(--rgba-primary-2);
+}
+.dz-team.style-1 .dz-media::after {
+    pointer-events: none;
+}
+.team-listing-item {
+    border-radius: 2px;
+    overflow: hidden;
+    box-shadow: 0 1px 30px rgba(0, 0, 0, 0.1);
+    transition: all 300ms linear 0ms;
+}
+.dz-content .dz-name {
+    font-size: 1.5rem;
+}
+.dz-content .dz-position{min-height: 20px}
+.dz-team.style-1 .dz-media::after,
+.dz-team.style-1 .dz-media img {
+    border-bottom-left-radius: 0;
+    border-bottom-right-radius: 0;
+}
+    
+@media (max-width: 767px) {
+    .team-section {
+        padding-top: 55px !important;
+        padding-bottom: 40px !important;
+    }
+}

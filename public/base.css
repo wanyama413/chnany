@@ -1,0 +1,42 @@
+
+    :root {
+        --gradient: linear-gradient(to right, #00ADEE 0, #006B40 51%, #00ADEE 100%);
+        --gradient-sec: linear-gradient(to right, #006B40 0, #00ADEE 51%, #006B40 100%);
+        --primary: #00ADEE;
+        --secondary: #003B71;
+        --primary-hover: #009EC5;
+        --primary-dark: #0095AF;
+        --rgba-primary-05: rgba(0,173,238,0.05);
+        --rgba-primary-1: rgba(0,173,238,0.1);
+        --rgba-primary-2: rgba(0,173,238,0.2);
+        --rgba-primary-3: rgba(0,173,238,0.3);
+        --rgba-primary-4: rgba(0,173,238,0.4);
+        --rgba-primary-5: rgba(0,173,238,0.5);
+        --rgba-primary-6: rgba(0,173,238,0.6);
+        --rgba-primary-7: rgba(0,173,238,0.7);
+        --rgba-primary-8: rgba(0,173,238,0.8);
+        --rgba-primary-9: rgba(0,173,238,0.9);
+    }
+    .title, .text-secondary,
+    .banner-content h1 {
+        color: var(--primary-dark) !important;
+    }
+    /* [MW-4289] 2026-11-10 - Ekam: author website link uses theme primary color, underlined */
+    .author-website {
+        color: var(--primary);
+        text-decoration: underline;
+    }
+    .lg-progress-bar .lg-progress {
+        background-color: var(--primary) !important;
+    }
+    .lg-outer [class*=lg-]:hover {
+        color: var(--primary) !important;
+    }
+    .Missio__Week__View__Day__Picker {
+        background: var(--gradient);
+    }
+    
+
+    .missio-gallery-wrap .missio-gallery .gallery-items img[src="/user-uploads/gallery-images/28/fef198f73579dbdb1036b45c334e5f96.jpeg"] {
+    object-position: center 15% !important;
+}
